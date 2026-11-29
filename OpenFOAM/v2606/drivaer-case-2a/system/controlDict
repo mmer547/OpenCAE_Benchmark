@@ -1,0 +1,9 @@
+FoamFile
+{
+ version 2.0;
+ format ascii;
+ class dictionary;
+ object controlDict;
+}
+application simpleFoam; startFrom startTime; startTime 0; stopAt endTime; endTime 1600; deltaT 1; writeControl runTime; writeInterval 1600; writeFormat ascii; writePrecision 11; timePrecision 10; runTimeModifiable false;
+functions { loads { type forceCoeffs; libs (forces); patches (body upperBody wheelArea); rho rhoInf; rhoInf 1.204; magUInf 38.888888888888886; lRef 2.786; Aref 2.17; dragDir (1 0 0); liftDir (0 0 1); pitchAxis (0 1 0); CofR (1.393 0 0); writeControl timeStep; writeInterval 1; } }

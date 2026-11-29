@@ -1,0 +1,50 @@
+{
+  "domain": "domain.stl",
+  "baseCellSize": 0.105,
+  "surfaceRefinement": {
+    "default": 0,
+    "turbine": 3
+  },
+  "fillThinGaps": 0,
+  "fillThinWalls": 1,
+  "thinCutCells": 0,
+  "strictInput": true,
+  "patchTypes": {
+    "inlet": "patch",
+    "outlet": "patch",
+    "outer": "patch",
+    "turbine": "wall"
+  },
+  "writeFormat": "ascii",
+  "rotatingZones": [
+    {
+      "name": "rotor",
+      "cylinder": {
+        "point1": [
+          0,
+          0,
+          -0.76
+        ],
+        "point2": [
+          0,
+          0,
+          0.76
+        ],
+        "radius": 0.66
+      },
+      "omega": 5.767441860465117,
+      "nonRotatingPatches": [],
+      "surfaceLevel": 1,
+      "volumeLevel": 1,
+      "ami": true
+    }
+  ],
+  "amiExactRims": true,
+  "openfoam": "com",
+  "exactFeatureCut": false,
+  "featureCaps": false,
+  "featureAngle": 78,
+  "featureSnapTolerance": 0.15,
+  "snapTolerance": 0.22,
+  "mergeRatio": 0
+}

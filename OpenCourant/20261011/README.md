@@ -1,6 +1,6 @@
 # OpenCourant 20261011
 
-倍精度SMP版のStarter・Engineで使用した入力です。棒の縦振動は各分割のフォルダ、他の3問題は `inputs/` にStarterとEngineのペアがあります。衝突の接触初期を短い出力間隔で追う条件は `impact/inputs-fine/` にあります。
+倍精度SMP版のStarter・Engineで使用した入力です。棒の縦振動は各分割のフォルダ、他の3問題は下記の手順で公式ZIPからStarterとEngineのペアを `inputs/` に生成します。衝突の短時間条件の生成先は `impact/inputs-fine/` です。
 
 ```bash
 cd axial-rod/N20

@@ -1,0 +1,16 @@
+FoamFile
+{
+ version 2.0;
+ format ascii;
+ class volVectorField;
+ object U;
+}
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (0 0 0);
+boundaryField
+{
+ rotorWall { type rotatingWallVelocity; origin (0 0 0); axis (0 0 1); omega 155.61355610781442; value uniform (0 0 0); }
+ housing { type noSlip; }
+ inlet { type flowRateInletVelocity; volumetricFlowRate constant 1.40324; value uniform (0 0 1.48); }
+ outlet { type inletOutlet; inletValue uniform (0 0 0); value uniform (0 0 0); }
+}

@@ -22,4 +22,4 @@ bash Allrun
 | [静止液滴](young-laplace-droplet) | 半径15・20・25格子の圧力差と偽速度 |
 | [NREL Phase VI 停止翼](nrel-phase-vi-parked) | `base` は8・6 cmの両境界条件、`fine` は5 cmのBouzidi補間、`surface` は6 cmの翼面外挿 |
 
-停止翼のSTL、翼平面形、圧力採取位置、実測参照値は再実行用の入力です。形状を再構成するときは、報告書を `nrel.pdf`、`risoe.pdf` として `prepare.py` の隣に置き、NumPy・pdfplumberで実行します。[NREL試験報告書](https://wdh.energy.gov/docs/projects/uae6/phase_vi_test_report.pdf) ・ [Risø実験比較資料](https://backend.orbit.dtu.dk/ws/portalfiles/portal/7711119/ris_r_1465.pdf)
+停止翼は実行前にSTL、翼平面形、圧力採取位置、参照値を手元で作成します。[停止翼の準備手順](nrel-phase-vi-parked/)に従い、報告書を `nrel.pdf`、`risoe.pdf` として `prepare.py` の隣に置き、NumPy・pdfplumberで実行します。[NREL試験報告書](https://wdh.energy.gov/docs/projects/uae6/phase_vi_test_report.pdf) ・ [Risø実験比較資料](https://backend.orbit.dtu.dk/ws/portalfiles/portal/7711119/ris_r_1465.pdf)

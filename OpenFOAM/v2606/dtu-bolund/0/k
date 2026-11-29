@@ -1,0 +1,18 @@
+FoamFile
+{
+ version 2.0;
+ format ascii;
+ class volScalarField;
+ object k;
+}
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform .7;
+boundaryField
+{
+ inlet { type atmBoundaryLayerInletK; d uniform 0; flowDir (1 0 0); zDir (0 0 1); Uref 10.5866432; Zref 5.3; z0 uniform 0.0003; zGround uniform 0.75; value uniform .7; }
+ outlet { type zeroGradient; }
+ sides { type zeroGradient; }
+ top { type zeroGradient; }
+ land { type kqRWallFunction; value uniform .7; }
+ sea { type kqRWallFunction; value uniform .7; }
+}

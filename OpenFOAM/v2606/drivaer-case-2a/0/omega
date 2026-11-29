@@ -1,0 +1,20 @@
+FoamFile
+{
+ version 2.0;
+ format ascii;
+ class volScalarField;
+ object omega;
+}
+dimensions [0 0 -1 0 0 0 0];
+internalField uniform 0.04521826354499575;
+boundaryField
+{
+ inlet { type fixedValue; value uniform 0.04521826354499575; }
+ outlet { type zeroGradient; }
+ slipRoad { type zeroGradient; }
+ far { type zeroGradient; }
+ body { type omegaWallFunction; value uniform 0.04521826354499575; }
+ ground { type omegaWallFunction; value uniform 0.04521826354499575; }
+ upperBody { type omegaWallFunction; value uniform 0.04521826354499575; }
+ wheelArea { type omegaWallFunction; value uniform 0.04521826354499575; }
+}

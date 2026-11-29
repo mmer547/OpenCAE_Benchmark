@@ -1,6 +1,6 @@
 # OpenFOAM v2606 / cutmesh
 
-問題ごとに格子、初期条件、境界条件、物性、ソルバ辞書を収録しました。実行単位は `system/controlDict` のあるディレクトリです。問題名の下のディレクトリには、格子生成方式、解像度、時間刻みなどを変えた条件が入っています。91ケースと、Francis-99の形状検査入力1件を収録しています。
+問題ごとに格子、初期条件、境界条件、物性、ソルバ辞書を収録しました。実行単位は `system/controlDict` のあるディレクトリです。問題名の下のディレクトリには、格子生成方式、解像度、時間刻みなどを変えた条件が入っています。Francis-99は形状検査用です。FDAポンプは[配布元から形状を準備](fda-centrifugal-pump/)してください。
 
 ```bash
 # OpenFOAM v2606の環境を読み込んだシェルで実行
@@ -12,6 +12,10 @@ app=$(foamDictionary system/controlDict -entry application -value)
 ```
 
 大きな `constant/polyMesh` のファイルはOpenFOAMが直接読めるgzip形式です。格子と初期条件は各ケースのメッシュに対応します。同じ問題で複数の格子を使用しているため、ケース単位で扱ってください。並列実行ではケースに含まれる `decomposeParDict` の分割数を使用し、後続ケースの初期場に使う前に `reconstructPar -latestTime` で最終時刻を復元します。
+
+## 実験形状を使った5題
+
+[軸流ファン](eaa-fan-01/)と[横流れ水車](unh-rm2/)には格子と解析設定を収録しました。[ヒートシンク](itherm-heat-sink/)、[Bolund](dtu-bolund/)、[DrivAer](drivaer-case-2a/)には解析設定と形状・実験値の入手先を掲載しています。
 
 ## cutmesh v1.0.0で格子を直接生成した3題
 

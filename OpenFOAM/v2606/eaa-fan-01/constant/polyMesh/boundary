@@ -1,0 +1,41 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  written by cutmesh
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+4
+(
+    rotorWall
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          84401;
+        startFace       1974425;
+    }
+    inlet
+    {
+        type            patch;
+        nFaces          6006;
+        startFace       2058826;
+    }
+    housing
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          70338;
+        startFace       2064832;
+    }
+    outlet
+    {
+        type            patch;
+        nFaces          6400;
+        startFace       2135170;
+    }
+)

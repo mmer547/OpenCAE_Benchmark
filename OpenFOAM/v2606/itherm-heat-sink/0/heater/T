@@ -1,0 +1,8 @@
+FoamFile
+{
+ version 2.0;
+ format ascii;
+ class volScalarField;
+ object T;
+}
+dimensions [0 0 0 1 0 0 0]; internalField uniform 311.8258965; boundaryField { contact { qr none; qrNbr none; thicknessLayers (0.00016); kappaLayers (10); type compressible::turbulentTemperatureRadCoupledMixed; Tnbr T; kappaMethod solidThermo; value uniform 311.8258965;} insulated {type zeroGradient;} cartridges {type externalWallHeatFluxTemperature; mode power; Q constant 18.27; kappaMethod solidThermo; value uniform 311.8258965;} }

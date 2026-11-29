@@ -1,0 +1,8 @@
+FoamFile
+{
+ version 2.0;
+ format ascii;
+ class volScalarField;
+ object T;
+}
+dimensions [0 0 0 1 0 0 0]; internalField uniform 300.54999999999995; boundaryField {coupled {type compressible::turbulentTemperatureCoupledBaffleMixed; Tnbr T; kappaMethod fluidThermo; value uniform 300.54999999999995;} inlet {type fixedValue; value uniform 300.54999999999995;} outlet {type zeroGradient;} walls {type zeroGradient;}}
