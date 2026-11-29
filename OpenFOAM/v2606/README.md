@@ -13,6 +13,15 @@ app=$(foamDictionary system/controlDict -entry application -value)
 
 大きな `constant/polyMesh` のファイルはOpenFOAMが直接読めるgzip形式です。格子と初期条件は各ケースのメッシュに対応します。同じ問題で複数の格子を使用しているため、ケース単位で扱ってください。並列実行ではケースに含まれる `decomposeParDict` の分割数を使用し、後続ケースの初期場に使う前に `reconstructPar -latestTime` で最終時刻を復元します。
 
+## 精度を確認した条件と比較ケース
+
+各問題で、同じ計算条件が主要な検証量を同時に再現できるかを確認しました。原典に許容幅がある場合はその範囲を、相対誤差や正規化RMSEで判定する場合は原則5%を目安としています。Sod衝撃波管は厳密解のセル平均に対する絶対誤差と、格子・時間刻みを細かくしたときの誤差低下で評価します。表の各記事から設定・評価方法・計算入力を参照できます。
+
+| 掲載区分 | 問題 |
+| --- | --- |
+| 推奨条件あり | [Sod衝撃波管](sod-shock-tube/README.md) ・ [正方形キャビティ](natural-convection-cavity/README.md) ・ [同心円筒](annular-couette/README.md) ・ [正三角形管](triangular-duct/README.md) ・ [偏心二重円管](eccentric-annulus/README.md) ・ [空冷ヒートシンク](itherm-heat-sink/README.md) |
+| 検証中（比較用の入力） | [後向き段差](backward-facing-step/README.md) ・ [ダム崩壊](dam-break/README.md) ・ [FDAノズル](fda-nozzle/README.md) ・ [FDA遠心ポンプ](fda-centrifugal-pump/README.md) ・ [90°曲がり管](pipe-bend/README.md) ・ [5×5円柱群](pin-array/README.md) ・ [AIJ市街地](urban-flow/README.md) ・ [EAA軸流ファン](eaa-fan-01/README.md) ・ [UNH横流れ水車](unh-rm2/README.md) ・ [DTU Bolund](dtu-bolund/README.md) |
+
 ## 実験形状を使った5題
 
 [軸流ファン](eaa-fan-01/)と[横流れ水車](unh-rm2/)には格子と解析設定を収録しました。[ヒートシンク](itherm-heat-sink/)、[Bolund](dtu-bolund/)、[DrivAer](drivaer-case-2a/)には解析設定と形状・実験値の入手先を掲載しています。
