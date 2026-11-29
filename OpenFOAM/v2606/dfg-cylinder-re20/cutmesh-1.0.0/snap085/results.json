@@ -1,0 +1,174 @@
+{
+  "reference": {
+    "Cd": 5.57953523384,
+    "Cl": 0.010618948146,
+    "delta_p": 0.11752016697
+  },
+  "rows": [
+    {
+      "concave": 0,
+      "mesh_sha256": {
+        "points": "8d72e5d6cd612e2e5d79a1125fc72354f7b75f885e0f966c065fe4fb302c0292",
+        "faces": "a4c49576711024161316875e73c181d0bbdad57e54b6ce9596c2b053978d7f7c",
+        "owner": "e9e768839156ddf6df50a3cc1af636aaef26f0f7feab7e91edec8f22247e66df",
+        "neighbour": "704e8595ad134ae354a17c7ac656ece4d306ef89f848278ebb772d7f20cedeca",
+        "boundary": "b845c5a030ed7f8cf91df101cfda4c05001590e8c3c8862bf235940e14b160d3"
+      },
+      "end": "1551",
+      "cells": 35748,
+      "max_nonorth_deg": 22.7572183186,
+      "max_skewness": 0.599830709061,
+      "values": {
+        "Cd": 5.628488685311,
+        "Cl": 0.008968880788386,
+        "delta_p": 0.11184650457056501
+      },
+      "relative_error_pct": {
+        "Cd": 0.8773750755098009,
+        "Cl": -15.538896460621244,
+        "delta_p": -4.827820233512215
+      },
+      "pressure_probe_x": [
+        0.1501373816,
+        0.24987479829487286
+      ],
+      "case": "bare/F01_20",
+      "wall_faces": 60,
+      "max_face_radius_error_mm": 0.08941960177033526,
+      "openfoam_face_centre_max_error_mm": 0.09570328760290236,
+      "default_openfoam_face_centre_max_error_mm": 2.0141458477606276
+    },
+    {
+      "concave": 8,
+      "mesh_sha256": {
+        "points": "180b8b5b5c2db86d77eb60054547f5db8784c050205d8fda1bc18eb471136e06",
+        "faces": "c8227bd494fa6d85bfa393656f8e40d0080c6ab5ec02e83d8e60f5be49513ad3",
+        "owner": "fc13b9185a4a5d23e2eec86bc74f51978e973633295a9a88d7df0ad126ee371f",
+        "neighbour": "9aeb5b2e5bd16a8c73d14f9a76ec81cf54552e8be0ff69bb9c2a175ea4571d6b",
+        "boundary": "fe662dea55962ddc0375bc7af6086f84837f2862fe2cca72fec1c75c018bba45"
+      },
+      "end": "487",
+      "cells": 9092,
+      "max_nonorth_deg": 42.7174835023,
+      "max_skewness": 0.539062490222,
+      "values": {
+        "Cd": 5.551967071072,
+        "Cl": 0.009973341190438,
+        "delta_p": 0.11246911003565
+      },
+      "relative_error_pct": {
+        "Cd": -0.4940942500156309,
+        "Cl": -6.079763708095609,
+        "delta_p": -4.2980341711388315
+      },
+      "pressure_probe_x": [
+        0.150482742161,
+        0.24951725783900003
+      ],
+      "case": "F01_10",
+      "wall_faces": 40,
+      "max_face_radius_error_mm": 0.2421272889737286,
+      "openfoam_face_centre_max_error_mm": 0.2421272889737286,
+      "default_openfoam_face_centre_max_error_mm": 4.07578894188336
+    },
+    {
+      "concave": 80,
+      "mesh_sha256": {
+        "points": "82cbba83eada36d45d250e29ddb0ba864600111e4b1d0765d3d315743b0887ee",
+        "faces": "607623b2787a88a718bf1b75d3a5adafe8bf489fc8074472e99799a50e0bffe6",
+        "owner": "cfc104e132a29a0604140cb23a366190cf4a8498dde72f329d99facf65b4bacf",
+        "neighbour": "0ecfeb5f4bde5803246db288b3b6290e001087d8138cf48809c8802fb7536566",
+        "boundary": "447b16f9a930280d17e3cdc6aba3d083799c9b4e411f9f9feb04a11119154bd5"
+      },
+      "end": "1541",
+      "cells": 35988,
+      "max_nonorth_deg": 18.5066895615,
+      "max_skewness": 2.26351501361,
+      "values": {
+        "Cd": 5.560659927422,
+        "Cl": 0.0107959392564,
+        "delta_p": 0.11579057680855473
+      },
+      "relative_error_pct": {
+        "Cd": -0.3382953172070824,
+        "Cl": 1.6667480428997905,
+        "delta_p": -1.471739026618979
+      },
+      "pressure_probe_x": [
+        0.1501373816,
+        0.24987479829487286
+      ],
+      "case": "F01_20",
+      "wall_faces": 60,
+      "max_face_radius_error_mm": 0.08941960177033526,
+      "openfoam_face_centre_max_error_mm": 0.09570328760290236,
+      "default_openfoam_face_centre_max_error_mm": 2.0141458477606276
+    },
+    {
+      "concave": 152,
+      "mesh_sha256": {
+        "points": "ce73cc2fb8114892be96b397cccef261418e4b3411862fe93d3a818f6f6db742",
+        "faces": "23cfd29422f1a94b863812d333bce6f03879117675535489b45031e1dd935d48",
+        "owner": "f4e696e41ba21da40226a3a22e9cf5c658cd780c0cb23f5b0d1da0621e39013a",
+        "neighbour": "40b8268c314e36efe5ade521b483353acdcd8d193a5d1aaecb27383c5445c86a",
+        "boundary": "76ee4a9ab861acc389aa3ab28bb50b3e9992fcbde05d464d3271db9a9800d082"
+      },
+      "end": "5549",
+      "cells": 143536,
+      "max_nonorth_deg": 57.184258675,
+      "max_skewness": 2.14883533359,
+      "values": {
+        "Cd": 5.572665494251,
+        "Cl": 0.01080510741185,
+        "delta_p": 0.1169116408839
+      },
+      "relative_error_pct": {
+        "Cd": -0.12312386786867968,
+        "Cl": 1.753085741548932,
+        "delta_p": -0.5178056684137844
+      },
+      "pressure_probe_x": [
+        0.150040876956,
+        0.24995912304400003
+      ],
+      "case": "F01_40",
+      "wall_faces": 124,
+      "max_face_radius_error_mm": 0.041428529913609125,
+      "openfoam_face_centre_max_error_mm": 0.04366753222694031,
+      "default_openfoam_face_centre_max_error_mm": 0.9980301341592501
+    },
+    {
+      "concave": 272,
+      "mesh_sha256": {
+        "points": "9b8263cb3d248df56b7165cee601f18eed2b59832456f573ff0c0d062068d8dd",
+        "faces": "80b1b7de2c7af530adfacf0ef32ecffd5aa9f98198e88886789b2ab11d8c2d02",
+        "owner": "5eebd354dc7162f7b7f9817497b52f71ab1d2401ea62c628e4d45d8f7365e96d",
+        "neighbour": "10e60fb853c999246267b00d4853091e4f01743aeb6490f1b63434d2ff61c9b5",
+        "boundary": "af7e137f5fae43fd12e5e972f02afeb2ec2b7b100dd0631ff5f926c24bb4cddf"
+      },
+      "end": "11664",
+      "cells": 322548,
+      "max_nonorth_deg": 20.4518004182,
+      "max_skewness": 2.48164703129,
+      "values": {
+        "Cd": 5.580970755246,
+        "Cl": 0.01082130633089,
+        "delta_p": 0.11710184482479999
+      },
+      "relative_error_pct": {
+        "Cd": 0.02572833302123545,
+        "Cl": 1.905633044890842,
+        "delta_p": -0.3559577526015656
+      },
+      "pressure_probe_x": [
+        0.150027251304,
+        0.249972748696
+      ],
+      "case": "F01_60",
+      "wall_faces": 172,
+      "max_face_radius_error_mm": 0.028817077776126243,
+      "openfoam_face_centre_max_error_mm": 0.0296641917262655,
+      "default_openfoam_face_centre_max_error_mm": 0.6616497806213109
+    }
+  ]
+}

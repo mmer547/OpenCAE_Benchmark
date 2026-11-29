@@ -1,0 +1,82 @@
+{
+  "bare/F01_20": {
+    "default": {
+      "vertices_min_mm": -0.026714246231560046,
+      "vertices_max_mm": 4.083269131959846,
+      "face_centres_max_abs_mm": 2.0141458477606276,
+      "wall_perimeter_mm": 399.4743224283886,
+      "empty_faces_off_cap_planes": 0
+    },
+    "snap085": {
+      "vertices_min_mm": -0.026714246231560046,
+      "vertices_max_mm": 3.61932706027801e-11,
+      "face_centres_max_abs_mm": 0.08941960177033526,
+      "wall_perimeter_mm": 313.93960627439765,
+      "empty_faces_off_cap_planes": 0
+    }
+  },
+  "F01_10": {
+    "default": {
+      "vertices_min_mm": -0.014965382142073658,
+      "vertices_max_mm": 8.30951894845302,
+      "face_centres_max_abs_mm": 4.07578894188336,
+      "wall_perimeter_mm": 408.157741514877,
+      "empty_faces_off_cap_planes": 0
+    },
+    "snap085": {
+      "vertices_min_mm": -0.018167404790596364,
+      "vertices_max_mm": 1.3877787807814457e-14,
+      "face_centres_max_abs_mm": 0.2421272889737286,
+      "wall_perimeter_mm": 313.74173228805955,
+      "empty_faces_off_cap_planes": 0
+    }
+  },
+  "F01_20": {
+    "default": {
+      "vertices_min_mm": -0.026714246231560046,
+      "vertices_max_mm": 4.083269131959846,
+      "face_centres_max_abs_mm": 2.0141458477606276,
+      "wall_perimeter_mm": 399.4743224283886,
+      "empty_faces_off_cap_planes": 0
+    },
+    "snap085": {
+      "vertices_min_mm": -0.026714246231560046,
+      "vertices_max_mm": 3.61932706027801e-11,
+      "face_centres_max_abs_mm": 0.08941960177033526,
+      "wall_perimeter_mm": 313.93960627439765,
+      "empty_faces_off_cap_planes": 0
+    }
+  },
+  "F01_40": {
+    "default": {
+      "vertices_min_mm": -0.026714246231560046,
+      "vertices_max_mm": 2.0216301167120325,
+      "face_centres_max_abs_mm": 0.9980301341592501,
+      "wall_perimeter_mm": 379.49838551394276,
+      "empty_faces_off_cap_planes": 0
+    },
+    "snap085": {
+      "vertices_min_mm": -0.026714246231560046,
+      "vertices_max_mm": 1.3877787807814457e-14,
+      "face_centres_max_abs_mm": 0.041428529913609125,
+      "wall_perimeter_mm": 314.0119392577182,
+      "empty_faces_off_cap_planes": 0
+    }
+  },
+  "F01_60": {
+    "default": {
+      "vertices_min_mm": -0.026761729301764958,
+      "vertices_max_mm": 1.3430726694350499,
+      "face_centres_max_abs_mm": 0.6616497802183763,
+      "wall_perimeter_mm": 353.088851805813,
+      "empty_faces_off_cap_planes": 0
+    },
+    "snap085": {
+      "vertices_min_mm": -0.026769972485185534,
+      "vertices_max_mm": 1.3877787807814457e-14,
+      "face_centres_max_abs_mm": 0.028817077776126243,
+      "wall_perimeter_mm": 314.06080024591245,
+      "empty_faces_off_cap_planes": 0
+    }
+  }
+}
