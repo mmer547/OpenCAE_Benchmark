@@ -1,0 +1,164 @@
+{
+  "reference": {
+    "Cd": 5.57953523384,
+    "Cl": 0.010618948146,
+    "delta_p": 0.11752016697
+  },
+  "rows": [
+    {
+      "concave": 0,
+      "mesh_sha256": {
+        "points": "175fe3277a44bfe760c6fb8a02ffcf89323b07112b9308b0bd313620bb7bf9c0",
+        "faces": "8374bf74244a0e4553032a269711d00f7de5c356628e4e090154a0c175ba91ed",
+        "owner": "991f7d668b1c6ec5e088c4fb4750e4d2de43c6c6897f76008340b3309c4161de",
+        "neighbour": "e9066ce752d9868cfeb82ca93611172d3236dde330ba967f2e1b35917896cc82",
+        "boundary": "1093af9839f3e0f71680ca258fbaeec99be3469a64dc334d3ea241bf25c1f545"
+      },
+      "end": "1549",
+      "cells": 35748,
+      "max_nonorth_deg": 6.73123434855,
+      "max_skewness": 0.439781495153,
+      "values": {
+        "Cd": 5.712583173836,
+        "Cl": 0.01631321273977,
+        "delta_p": 0.11374203867600155
+      },
+      "relative_error_pct": {
+        "Cd": 2.384570298777966,
+        "Cl": 53.62362180773004,
+        "delta_p": -3.2148765538793977
+      },
+      "pressure_probe_x": [
+        0.1501373816,
+        0.24987479829487286
+      ],
+      "case": "bare/F01_20",
+      "wall_faces": 80,
+      "max_face_radius_error_mm": 2.0141458477606276
+    },
+    {
+      "concave": 8,
+      "mesh_sha256": {
+        "points": "3f3b85bba240c9e630f05a57c3739e0d5f5a74280720127b544df1d7357711ea",
+        "faces": "c8227bd494fa6d85bfa393656f8e40d0080c6ab5ec02e83d8e60f5be49513ad3",
+        "owner": "fc13b9185a4a5d23e2eec86bc74f51978e973633295a9a88d7df0ad126ee371f",
+        "neighbour": "9aeb5b2e5bd16a8c73d14f9a76ec81cf54552e8be0ff69bb9c2a175ea4571d6b",
+        "boundary": "fe662dea55962ddc0375bc7af6086f84837f2862fe2cca72fec1c75c018bba45"
+      },
+      "end": "479",
+      "cells": 9092,
+      "max_nonorth_deg": 53.759690216,
+      "max_skewness": 2.54963905848,
+      "values": {
+        "Cd": 12.41537102499,
+        "Cl": 0.1056573818057,
+        "delta_p": 0.11639732141199999
+      },
+      "relative_error_pct": {
+        "Cd": 122.51622231347356,
+        "Cl": 894.9891491418533,
+        "delta_p": -0.9554492534771919
+      },
+      "pressure_probe_x": [
+        0.150482742161,
+        0.24951725783900003
+      ],
+      "case": "F01_10",
+      "wall_faces": 40,
+      "max_face_radius_error_mm": 4.07578894188336
+    },
+    {
+      "concave": 0,
+      "mesh_sha256": {
+        "points": "e62cc64014bf3506965be6b399afb38433e1ecaa624990c368be577d300739a0",
+        "faces": "9fe5ffc53afca5732a7ce50d598718fa5a265229b44aea045f30e279ce8c4a81",
+        "owner": "e0e597d0721542c3f49fd6a78e9659b7f76b911e010af845bc107d2231759503",
+        "neighbour": "77238009dbf7023af235d8a60d79f166487dbf33e54f45a1cc3734f0d90913d2",
+        "boundary": "29a0f3537715044ffbe3b30354299d76eabccea9bcd072fe5c42895c2b466c71"
+      },
+      "end": "1522",
+      "cells": 36068,
+      "max_nonorth_deg": 58.6426149439,
+      "max_skewness": 2.50056687018,
+      "values": {
+        "Cd": 13.61054340046,
+        "Cl": 0.06884372868515,
+        "delta_p": 0.11353324834729336
+      },
+      "relative_error_pct": {
+        "Cd": 143.93686624491164,
+        "Cl": 548.3102444669382,
+        "delta_p": -3.3925399576094972
+      },
+      "pressure_probe_x": [
+        0.1501373816,
+        0.24987479829487286
+      ],
+      "case": "F01_20",
+      "wall_faces": 80,
+      "max_face_radius_error_mm": 2.0141458477606276
+    },
+    {
+      "concave": 0,
+      "mesh_sha256": {
+        "points": "f74e5f34218b002ae76fc37b6419cd1380ccd7af50122e47f55f230d2aec3499",
+        "faces": "cabc2a37f02be3455ae0215bd8abc47f5d28981371504ab39ff6d4ee9df14c47",
+        "owner": "454b9230b84d613e2b7234fc468f0636ac6ef5e43d88c63e747ed2f6874e134a",
+        "neighbour": "8ac6dc2af5256398f34b33ab57152560421bfc1312627894e1de322445f09865",
+        "boundary": "9cd1314c184f0cf384492eda08d3d55905a863507a4f3398446ef6dbf68a8c0b"
+      },
+      "end": "5539",
+      "cells": 143680,
+      "max_nonorth_deg": 50.8846127939,
+      "max_skewness": 2.50909653856,
+      "values": {
+        "Cd": 9.652027534602,
+        "Cl": 0.03603839565435,
+        "delta_p": 0.117137196887
+      },
+      "relative_error_pct": {
+        "Cd": 72.98981241416396,
+        "Cl": 239.3782054385973,
+        "delta_p": -0.32587605419056587
+      },
+      "pressure_probe_x": [
+        0.150040876956,
+        0.24995912304400003
+      ],
+      "case": "F01_40",
+      "wall_faces": 160,
+      "max_face_radius_error_mm": 0.9980301341592501
+    },
+    {
+      "concave": 120,
+      "mesh_sha256": {
+        "points": "88b364d471de653a114afa8ac1920f4956d3b541d870d0252185e7669c858a59",
+        "faces": "e9f0a3badcffc38732844f7a3b2ffcd06582e278f312e58ae668471c4d15b385",
+        "owner": "14a6f461f2a73c3cba7041086228d8765f16549d1ec657037d646ae4306f2831",
+        "neighbour": "408185f423b7cdf139943c5724bbeaae9653daef5010d62ace406616da713be9",
+        "boundary": "b89ac4d49bdc6e8e4888842099442782b67bb40bc1d1638949a0e76937ee7334"
+      },
+      "end": "11656",
+      "cells": 322716,
+      "max_nonorth_deg": 51.6427359436,
+      "max_skewness": 2.51939681962,
+      "values": {
+        "Cd": 8.188261851734,
+        "Cl": 0.02044550843387,
+        "delta_p": 0.11700019564955001
+      },
+      "relative_error_pct": {
+        "Cd": 46.75526739345632,
+        "Cl": 92.53798166037302,
+        "delta_p": -0.44245284350449277
+      },
+      "pressure_probe_x": [
+        0.150027251304,
+        0.249972748696
+      ],
+      "case": "F01_60",
+      "wall_faces": 212,
+      "max_face_radius_error_mm": 0.6616497802183763
+    }
+  ]
+}

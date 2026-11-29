@@ -1,0 +1,264 @@
+solid inlet
+facet normal -1.0 0.0 0.0 
+outer loop
+vertex -1.651 0.0127 0.0015875
+vertex -1.651 0.1143 0.0015875
+vertex -1.651 0.1143 0.0
+endloop
+endfacet
+facet normal -1.0 0.0 0.0 
+outer loop
+vertex -1.651 0.0127 0.0015875
+vertex -1.651 0.1143 0.0
+vertex -1.651 0.0127 0.0
+endloop
+endfacet
+endsolid inlet
+solid startup
+facet normal 0.0 -1.0 0.0 
+outer loop
+vertex -1.397 0.0127 0.0
+vertex -1.397 0.0127 0.0015875
+vertex -1.651 0.0127 0.0015875
+endloop
+endfacet
+facet normal 0.0 -1.0 0.0 
+outer loop
+vertex -1.397 0.0127 0.0
+vertex -1.651 0.0127 0.0015875
+vertex -1.651 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 1.0 0.0 
+outer loop
+vertex -1.651 0.1143 0.0
+vertex -1.651 0.1143 0.0015875
+vertex -1.397 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 1.0 0.0 
+outer loop
+vertex -1.651 0.1143 0.0
+vertex -1.397 0.1143 0.0015875
+vertex -1.397 0.1143 0.0
+endloop
+endfacet
+endsolid startup
+solid emptyZ
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex -1.651 0.1143 0.0
+vertex -1.397 0.1143 0.0
+vertex -1.397 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex -1.651 0.1143 0.0
+vertex -1.397 0.0127 0.0
+vertex -1.651 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex -1.651 0.0127 0.0015875
+vertex -1.397 0.0127 0.0015875
+vertex -1.397 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex -1.651 0.0127 0.0015875
+vertex -1.397 0.1143 0.0015875
+vertex -1.651 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex -1.397 0.1143 0.0
+vertex 0.0 0.1143 0.0
+vertex 0.0 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex -1.397 0.1143 0.0
+vertex 0.0 0.0127 0.0
+vertex -1.397 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex -1.397 0.0127 0.0015875
+vertex 0.0 0.0127 0.0015875
+vertex 0.0 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex -1.397 0.0127 0.0015875
+vertex 0.0 0.1143 0.0015875
+vertex -1.397 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex 0.0 0.0127 0.0
+vertex 0.635 0.0127 0.0
+vertex 0.635 0.0 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex 0.0 0.0127 0.0
+vertex 0.635 0.0 0.0
+vertex 0.0 0.0 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex 0.0 0.0 0.0015875
+vertex 0.635 0.0 0.0015875
+vertex 0.635 0.0127 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex 0.0 0.0 0.0015875
+vertex 0.635 0.0127 0.0015875
+vertex 0.0 0.0127 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex 0.0 0.1143 0.0
+vertex 0.635 0.1143 0.0
+vertex 0.635 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0 
+outer loop
+vertex 0.0 0.1143 0.0
+vertex 0.635 0.0127 0.0
+vertex 0.0 0.0127 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex 0.0 0.0127 0.0015875
+vertex 0.635 0.0127 0.0015875
+vertex 0.635 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 0.0 1.0 
+outer loop
+vertex 0.0 0.0127 0.0015875
+vertex 0.635 0.1143 0.0015875
+vertex 0.0 0.1143 0.0015875
+endloop
+endfacet
+endsolid emptyZ
+solid lowerWall
+facet normal 0.0 -1.0 0.0 
+outer loop
+vertex 0.0 0.0127 0.0
+vertex 0.0 0.0127 0.0015875
+vertex -1.397 0.0127 0.0015875
+endloop
+endfacet
+facet normal 0.0 -1.0 0.0 
+outer loop
+vertex 0.0 0.0127 0.0
+vertex -1.397 0.0127 0.0015875
+vertex -1.397 0.0127 0.0
+endloop
+endfacet
+facet normal -1.0 0.0 0.0 
+outer loop
+vertex 0.0 0.0 0.0015875
+vertex 0.0 0.0127 0.0015875
+vertex 0.0 0.0127 0.0
+endloop
+endfacet
+facet normal -1.0 0.0 0.0 
+outer loop
+vertex 0.0 0.0 0.0015875
+vertex 0.0 0.0127 0.0
+vertex 0.0 0.0 0.0
+endloop
+endfacet
+facet normal 0.0 -1.0 0.0 
+outer loop
+vertex 0.635 0.0 0.0
+vertex 0.635 0.0 0.0015875
+vertex 0.0 0.0 0.0015875
+endloop
+endfacet
+facet normal 0.0 -1.0 0.0 
+outer loop
+vertex 0.635 0.0 0.0
+vertex 0.0 0.0 0.0015875
+vertex 0.0 0.0 0.0
+endloop
+endfacet
+endsolid lowerWall
+solid upperWall
+facet normal 0.0 1.0 0.0 
+outer loop
+vertex -1.397 0.1143 0.0
+vertex -1.397 0.1143 0.0015875
+vertex 0.0 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 1.0 0.0 
+outer loop
+vertex -1.397 0.1143 0.0
+vertex 0.0 0.1143 0.0015875
+vertex 0.0 0.1143 0.0
+endloop
+endfacet
+facet normal 0.0 1.0 0.0 
+outer loop
+vertex 0.0 0.1143 0.0
+vertex 0.0 0.1143 0.0015875
+vertex 0.635 0.1143 0.0015875
+endloop
+endfacet
+facet normal 0.0 1.0 0.0 
+outer loop
+vertex 0.0 0.1143 0.0
+vertex 0.635 0.1143 0.0015875
+vertex 0.635 0.1143 0.0
+endloop
+endfacet
+endsolid upperWall
+solid outlet
+facet normal 1.0 0.0 0.0 
+outer loop
+vertex 0.635 0.0 0.0
+vertex 0.635 0.0127 0.0
+vertex 0.635 0.0127 0.0015875
+endloop
+endfacet
+facet normal 1.0 0.0 0.0 
+outer loop
+vertex 0.635 0.0 0.0
+vertex 0.635 0.0127 0.0015875
+vertex 0.635 0.0 0.0015875
+endloop
+endfacet
+facet normal 1.0 0.0 0.0 
+outer loop
+vertex 0.635 0.0127 0.0
+vertex 0.635 0.1143 0.0
+vertex 0.635 0.1143 0.0015875
+endloop
+endfacet
+facet normal 1.0 0.0 0.0 
+outer loop
+vertex 0.635 0.0127 0.0
+vertex 0.635 0.1143 0.0015875
+vertex 0.635 0.0127 0.0015875
+endloop
+endfacet
+endsolid outlet

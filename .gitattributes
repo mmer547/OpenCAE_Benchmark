@@ -4,3 +4,4 @@ Allrun text eol=lf
 *.py text eol=lf
 *.gz binary
 *.stl binary
+OpenFOAM/v2606/**/cutmesh-1.0.0/**/constant/polyMesh/boundary -text whitespace=trailing-space,space-before-tab,cr-at-eol

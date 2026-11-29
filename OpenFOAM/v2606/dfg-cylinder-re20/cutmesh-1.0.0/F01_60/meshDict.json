@@ -1,0 +1,29 @@
+{
+  "domain": "domain.stl",
+  "baseCellSize": 0.0016666666666666668,
+  "surfaceRefinement": {
+    "default": 0
+  },
+  "fillThinGaps": 0,
+  "fillThinWalls": 0,
+  "thinCutCells": 0,
+  "strictInput": true,
+  "writeFormat": "ascii",
+  "patchTypes": {
+    "frontBack": "empty",
+    "cylinder": "wall",
+    "outlet": "patch",
+    "walls": "wall",
+    "inlet": "patch"
+  },
+  "addLayers": {
+    "patches": [
+      "cylinder"
+    ],
+    "nLayers": 4,
+    "expansionRatio": 1.25,
+    "relativeSizes": false,
+    "finalLayerThickness": 0.0007,
+    "minThickness": 3.3333333333333335e-05
+  }
+}

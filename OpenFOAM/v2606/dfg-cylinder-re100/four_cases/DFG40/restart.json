@@ -1,8 +1,0 @@
-{
-  "source": "../DFG20",
-  "method": "idw2d",
-  "fields": [
-    "U",
-    "p"
-  ]
-}

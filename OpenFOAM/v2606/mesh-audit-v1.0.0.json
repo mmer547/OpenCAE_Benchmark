@@ -1,0 +1,129 @@
+{
+  "wheel_sha256": "3fdff2a5406e0912b8e75ad1811f1fb8913bed35ce6b9a12559f82e2f8551525",
+  "grids": [
+    {
+      "case": "bare/F01_20",
+      "reproduced_sha256": {
+        "points": "175fe3277a44bfe760c6fb8a02ffcf89323b07112b9308b0bd313620bb7bf9c0",
+        "faces": "8374bf74244a0e4553032a269711d00f7de5c356628e4e090154a0c175ba91ed",
+        "owner": "991f7d668b1c6ec5e088c4fb4750e4d2de43c6c6897f76008340b3309c4161de",
+        "neighbour": "e9066ce752d9868cfeb82ca93611172d3236dde330ba967f2e1b35917896cc82",
+        "boundary": "1093af9839f3e0f71680ca258fbaeec99be3469a64dc334d3ea241bf25c1f545"
+      },
+      "published_cases": [
+        "bare/F01_20",
+        "bare/DFG20",
+        "bare/DFG20dt1",
+        "bare/DFG20dt025"
+      ]
+    },
+    {
+      "case": "F01_10",
+      "reproduced_sha256": {
+        "points": "3f3b85bba240c9e630f05a57c3739e0d5f5a74280720127b544df1d7357711ea",
+        "faces": "c8227bd494fa6d85bfa393656f8e40d0080c6ab5ec02e83d8e60f5be49513ad3",
+        "owner": "fc13b9185a4a5d23e2eec86bc74f51978e973633295a9a88d7df0ad126ee371f",
+        "neighbour": "9aeb5b2e5bd16a8c73d14f9a76ec81cf54552e8be0ff69bb9c2a175ea4571d6b",
+        "boundary": "fe662dea55962ddc0375bc7af6086f84837f2862fe2cca72fec1c75c018bba45"
+      },
+      "published_cases": [
+        "F01_10",
+        "DFG10"
+      ]
+    },
+    {
+      "case": "F01_20",
+      "reproduced_sha256": {
+        "points": "e62cc64014bf3506965be6b399afb38433e1ecaa624990c368be577d300739a0",
+        "faces": "9fe5ffc53afca5732a7ce50d598718fa5a265229b44aea045f30e279ce8c4a81",
+        "owner": "e0e597d0721542c3f49fd6a78e9659b7f76b911e010af845bc107d2231759503",
+        "neighbour": "77238009dbf7023af235d8a60d79f166487dbf33e54f45a1cc3734f0d90913d2",
+        "boundary": "29a0f3537715044ffbe3b30354299d76eabccea9bcd072fe5c42895c2b466c71"
+      },
+      "published_cases": [
+        "F01_20",
+        "DFG20",
+        "DFG20dt1",
+        "DFG20dt025"
+      ]
+    },
+    {
+      "case": "F01_40",
+      "reproduced_sha256": {
+        "points": "f74e5f34218b002ae76fc37b6419cd1380ccd7af50122e47f55f230d2aec3499",
+        "faces": "cabc2a37f02be3455ae0215bd8abc47f5d28981371504ab39ff6d4ee9df14c47",
+        "owner": "454b9230b84d613e2b7234fc468f0636ac6ef5e43d88c63e747ed2f6874e134a",
+        "neighbour": "8ac6dc2af5256398f34b33ab57152560421bfc1312627894e1de322445f09865",
+        "boundary": "9cd1314c184f0cf384492eda08d3d55905a863507a4f3398446ef6dbf68a8c0b"
+      },
+      "published_cases": [
+        "F01_40"
+      ]
+    },
+    {
+      "case": "F01_60",
+      "reproduced_sha256": {
+        "points": "88b364d471de653a114afa8ac1920f4956d3b541d870d0252185e7669c858a59",
+        "faces": "e9f0a3badcffc38732844f7a3b2ffcd06582e278f312e58ae668471c4d15b385",
+        "owner": "14a6f461f2a73c3cba7041086228d8765f16549d1ec657037d646ae4306f2831",
+        "neighbour": "408185f423b7cdf139943c5724bbeaae9653daef5010d62ace406616da713be9",
+        "boundary": "b89ac4d49bdc6e8e4888842099442782b67bb40bc1d1638949a0e76937ee7334"
+      },
+      "published_cases": [
+        "F01_60"
+      ]
+    },
+    {
+      "case": "step4Re",
+      "reproduced_sha256": {
+        "points": "861e387e5ddf9d2543c0b0071102a2e2ead071b82d11eb94223508aa75abfc1d",
+        "faces": "84b97d4e6a91ad14906164a01ff1f35d75d73852a8b947fc66b624d0711b9fa7",
+        "owner": "681060c15f4dc39d982855d043857952b6e9b3174ce3eabccdd1f2fafc059695",
+        "neighbour": "3374cd46051dd4f992e022f3d4e62dd41779de82dcfde00e5affcbe1beb60037",
+        "boundary": "8063f5f9f7555c55b7e77ede7326a0211496397e8b8daf411d1c4007093e3a06"
+      },
+      "published_cases": [
+        "step4Re"
+      ]
+    },
+    {
+      "case": "step6Re",
+      "reproduced_sha256": {
+        "points": "8b029c49202e1b6388fc6ad4dadf20b6d215fd502292f2b2edc8eb5b77ade883",
+        "faces": "5d45755942914d08fe4afe3b23698dd36996cfffe4c1c8f174ae120dfde9c989",
+        "owner": "147a5bc0d8f5bf3d578c3390cf5836555283598b44aec7730e5e769648fa25a7",
+        "neighbour": "6b4fde37e89419b183d1c420179860f0ffd9016400bcc6fa92e627797646b5cf",
+        "boundary": "63b1da3aeb44c771a619c0e43ad4547bbf0d42a2f1284cc1cc5f2a68003f0ff7"
+      },
+      "published_cases": [
+        "step6Re"
+      ]
+    },
+    {
+      "case": "step8Re",
+      "reproduced_sha256": {
+        "points": "769b712ea9ede34802c36261df8ae2f7afd93cdc098b295ea2f7f71e6e8ef0b9",
+        "faces": "cd40092142cc7ab08b2427b451658aa4131b8978d71af51f72b3a114d59c5f06",
+        "owner": "69ba01654f9a4493e8ff7e888a15a32274272fd8ea6dbb186f1b0a8af4f9def4",
+        "neighbour": "ed997e3cf7816cacebe0b68c9b4ee4208cf5b3b60421ba1895fd9ac7cce2df4d",
+        "boundary": "bd79c7fd9f324bdee8771694f21e94541ddd9486a471a28f2f2ed7b52f8febda"
+      },
+      "published_cases": [
+        "step8Re"
+      ]
+    },
+    {
+      "case": "step8LupRe",
+      "reproduced_sha256": {
+        "points": "9dc9eec56e4ba21fbab54c709573f633acc61e6b27c05843fa32bda81d95a9f0",
+        "faces": "2a7bf2bc2ace25bb610f312b3ff2bc6b4d42c99558a1b82c7341f375a7f77188",
+        "owner": "df9b2d19c9cdcb475e11bb2a76b95a5159cac1509650b5360c114908bc391194",
+        "neighbour": "84a8f1065121ea6b7b493996e3113b0335a797043bb81b6fea9078b7b1c2fd52",
+        "boundary": "a30799214b4296255c4e145d64987d987bc2f1dd83286a1f1907d74dc65c2873"
+      },
+      "published_cases": [
+        "step8LupRe"
+      ]
+    }
+  ]
+}
